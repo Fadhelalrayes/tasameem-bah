@@ -1,0 +1,382 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تصاميم البحرين | تصميم مواقع وإدارة السوشيال</title>
+  <meta name="description" content="تصميم مواقع ويب احترافية، تصميم محتوى شبكات التواصل، وإدارة المواقع ووسائل التواصل الاجتماعي في البحرين. اتصل بنا عبر واتساب 0097333375858 أو البريد Richadvadv@gmail.com" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta property="og:title" content="تصاميم البحرين | تصميم مواقع وإدارة السوشيال" />
+  <meta property="og:description" content="نقدّم حلول تصميم متكاملة: مواقع ويب، محتوى سوشيال، وإدارة كاملة للحسابات." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_BH" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-1:#0b1220; /* slate-950 */
+      --bg-2:#0a2540; /* deep navy */
+      --bg-3:#0b3b7a; /* royal blue */
+      --brand:#06b6d4; /* cyan-500 */
+      --brand-2:#14b8a6; /* teal-500 */
+      --accent:#f59e0b; /* amber-500 */
+      --muted:#9ca3af; /* gray-400 */
+      --text:#e5e7eb; /* gray-200 */
+      --card:#0f172aee; /* glass */
+      --ring: 0 0 0 3px color-mix(in oklab, var(--brand) 30%, transparent);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:"Tajawal", system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Kufi Arabic", sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 80% -20%, color-mix(in oklab, var(--brand) 25%, transparent), transparent 60%),
+        radial-gradient(800px 500px at 0% 0%, color-mix(in oklab, var(--accent) 18%, transparent), transparent 70%),
+        linear-gradient(180deg, var(--bg-2), var(--bg-1) 40%, #060a13 100%);
+      overflow-x:hidden;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{width:min(1200px, 92%); margin-inline:auto}
+    .btn{display:inline-flex; align-items:center; gap:.6rem; padding:.9rem 1.2rem; border-radius:14px; font-weight:700; letter-spacing:.2px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); color:#041016; box-shadow:0 10px 30px color-mix(in oklab, var(--brand) 25%, transparent); border:1px solid color-mix(in oklab, var(--brand) 30%, transparent); transition:transform .15s ease, box-shadow .2s ease, filter .2s ease}
+    .btn:hover{transform:translateY(-2px); filter:saturate(1.1); box-shadow:0 14px 40px color-mix(in oklab, var(--brand) 35%, transparent)}
+    .btn.outline{background:transparent; color:var(--text); border:1px solid color-mix(in oklab, var(--text) 15%, transparent)}
+    .badge{display:inline-block; padding:.4rem .7rem; border-radius:999px; font-size:.9rem; background:color-mix(in oklab, var(--brand) 16%, transparent); border:1px solid color-mix(in oklab, var(--brand) 35%, transparent); color:color-mix(in oklab, var(--brand) 90%, white 10%)}
+    .grad-text{background:linear-gradient(90deg, #fff, color-mix(in oklab, #fff 50%, var(--brand)), var(--accent)); -webkit-background-clip:text; background-clip:text; color:transparent}
+    .section{padding-block:84px}
+    .card{background:linear-gradient(180deg, color-mix(in oklab, var(--card) 75%, transparent), color-mix(in oklab, #0b1220 70%, transparent)); border:1px solid color-mix(in oklab, #ffffff 10%, transparent); border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,.25); position:relative; overflow:hidden}
+    .card::before{content:""; position:absolute; inset:-1px; border-radius:inherit; padding:1px; background:conic-gradient(from 0turn, color-mix(in oklab, var(--brand) 55%, transparent), transparent 30%, color-mix(in oklab, var(--accent) 50%, transparent) 60%, transparent 85%, color-mix(in oklab, var(--brand-2) 50%, transparent)); -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events:none; opacity:.35}
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(14px); background:color-mix(in oklab, var(--bg-1) 65%, transparent);
+      border-bottom:1px solid color-mix(in oklab, #fff 8%, transparent)
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .logo{display:flex; align-items:center; gap:.9rem}
+    .logo .mark{width:36px; height:36px; border-radius:10px; background:linear-gradient(135deg, var(--brand), var(--accent)); box-shadow:0 6px 20px color-mix(in oklab, var(--brand) 25%, transparent)}
+    .logo span{font-size:1.15rem; font-weight:800; letter-spacing:.3px}
+    nav ul{display:flex; gap:1rem; list-style:none; margin:0; padding:0}
+    nav a{padding:.6rem .9rem; border-radius:12px; font-weight:600; color:var(--muted)}
+    nav a:hover{background:color-mix(in oklab, var(--brand) 12%, transparent); color:#fff}
+    .menu-btn{display:none}.hero{padding:80px 0 40px; position:relative}
+.hero-grid{display:grid; grid-template-columns: 1.2fr .8fr; gap:40px; align-items:center}
+.hero h1{font-size:clamp(1.8rem, 1.2rem + 3vw, 3.4rem); line-height:1.25; margin:0 0 12px}
+.hero p.lead{color:#cbd5e1; font-size:1.15rem; margin:0 0 20px}
+.hero .actions{display:flex; gap:12px; flex-wrap:wrap}
+.hero-visual{position:relative}
+.mock{aspect-ratio: 4 / 3; border-radius:22px; border:1px solid color-mix(in oklab, #fff 10%, transparent); background:
+  linear-gradient(135deg, color-mix(in oklab, var(--brand) 10%, #0a2540) 20%, #0b1220 80%),
+  radial-gradient(600px 300px at 60% 0%, color-mix(in oklab, var(--accent) 15%, transparent), transparent);
+  box-shadow: 0 30px 80px rgba(0,0,0,.4), inset 0 0 0 1px rgba(255,255,255,.04);
+  position:relative; overflow:hidden}
+.mock .shine{position:absolute; inset:0; background:linear-gradient(120deg, transparent, rgba(255,255,255,.08), transparent); transform:skewX(-12deg) translateX(-40%); animation:shine 6s infinite ease-in-out}
+@keyframes shine{50%{transform:skewX(-12deg) translateX(140%)}}
+
+.kpis{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin-top:18px}
+.kpis .k{padding:14px 16px; border-radius:14px; background:color-mix(in oklab, #ffffff 5%, transparent); border:1px solid color-mix(in oklab, #fff 10%, transparent); text-align:center}
+.k .t{font-weight:700; font-size:1.1rem}
+.k .s{font-size:.92rem; color:var(--muted)}
+
+.grid{display:grid; gap:20px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.section h2{font-size:clamp(1.4rem, 1rem + 1.5vw, 2.2rem); margin:0 0 10px}
+.section .sub{color:var(--muted); margin:0 0 26px}
+
+.service{padding:22px}
+.service h3{margin:6px 0 8px; font-size:1.2rem}
+.service p{margin:0; color:#cbd5e1}
+.icon{width:44px; height:44px; display:grid; place-items:center; border-radius:12px; background:linear-gradient(135deg, color-mix(in oklab, var(--brand) 18%, transparent), color-mix(in oklab, var(--accent) 15%, transparent)); border:1px solid color-mix(in oklab, #fff 10%, transparent)}
+
+.portfolio .item{padding:16px; display:grid; grid-template-rows:auto 1fr auto; gap:12px}
+.thumb{aspect-ratio: 16 / 10; border-radius:16px; background:linear-gradient(135deg, #0a2540, #10213a); border:1px solid color-mix(in oklab, #fff 10%, transparent); position:relative; overflow:hidden}
+.thumb::after{content:"نموذج عمل"; position:absolute; inset:auto 14px 12px auto; font-size:.9rem; padding:.35rem .7rem; border-radius:999px; background:color-mix(in oklab, var(--brand) 16%, transparent); border:1px solid color-mix(in oklab, var(--brand) 40%, transparent)}
+
+.pricing .plan{padding:22px; display:grid; gap:12px}
+.plan .title{display:flex; align-items:center; justify-content:space-between}
+.plan ul{margin:0; padding:0 1.1rem; display:grid; gap:8px}
+.plan li{color:#cbd5e1}
+
+.why ul{margin:0; padding:0 1.1rem; display:grid; gap:10px}
+
+.contact .cards{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin-bottom:16px}
+.contact .c-card{padding:18px; display:grid; gap:6px}
+
+form{display:grid; gap:12px}
+input, select, textarea{width:100%; padding:14px 14px; border-radius:12px; border:1px solid color-mix(in oklab, #fff 10%, transparent); background:color-mix(in oklab, #fff 4%, transparent); color:var(--text); outline:none}
+input:focus, select:focus, textarea:focus{box-shadow:var(--ring); border-color:color-mix(in oklab, var(--brand) 35%, transparent)}
+textarea{min-height:120px; resize:vertical}
+
+footer{margin-top:60px; padding:26px 0; border-top:1px solid color-mix(in oklab, #fff 8%, transparent); color:#cbd5e1}
+.ft{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+
+/* Mobile */
+@media (max-width: 900px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .contact .cards{grid-template-columns:1fr}
+  .menu-btn{display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:10px; border:1px solid color-mix(in oklab, #fff 10%, transparent); background:color-mix(in oklab, #fff 4%, transparent)}
+  nav ul{display:none; position:absolute; right:15px; top:60px; background:color-mix(in oklab, var(--bg-1) 80%, transparent); border:1px solid color-mix(in oklab, #fff 10%, transparent); border-radius:14px; padding:8px; flex-direction:column; width:220px}
+  nav ul.open{display:flex}
+  nav a{padding:.8rem}
+}
+
+/* Reveal on scroll */
+.reveal{opacity:0; transform:translateY(16px); transition:opacity .5s ease, transform .5s ease}
+.reveal.visible{opacity:1; transform:none}
+
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "تصاميم البحرين",
+    "url": "https://example.com",
+    "areaServed": "BH",
+    "telephone": "+97333375858",
+    "email": "Richadvadv@gmail.com",
+    "serviceType": ["تصميم مواقع ويب","تصميم محتوى شبكات التواصل","إدارة المواقع ووسائل التواصل"],
+    "address": {"@type":"PostalAddress","addressCountry":"BH"},
+    "inLanguage": "ar"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#" aria-label="الصفحة الرئيسية">
+        <div class="mark" aria-hidden="true"></div>
+        <span>تصاميم <span class="grad-text">البحرين</span></span>
+      </a>
+      <nav>
+        <button class="menu-btn" aria-label="فتح القائمة" onclick="document.querySelector('nav ul').classList.toggle('open')">☰</button>
+        <ul>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#portfolio">الأعمال</a></li>
+          <li><a href="#pricing">الباقات</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">موقع تصميم — جودة ونتيجة</span>
+          <h1>
+            نصمّم <span class="grad-text">حضورك الرقمي</span>
+            بأعلى معايير الاحتراف
+          </h1>
+          <p class="lead">مواقع ويب سريعة وجذابة، محتوى سوشيال مصمم بإتقان، وإدارة كاملة لحساباتك الرقمية — كل ذلك من فريق واحد يُركّز على النتيجة.</p>
+          <div class="actions">
+            <a class="btn" href="https://wa.me/97333375858?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D9%80%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A3%D9%88%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84" target="_blank" rel="noopener">اطلب عرض سعر عبر واتساب</a>
+            <a class="btn outline" href="#services">استكشف خدماتنا</a>
+          </div>
+          <div class="kpis">
+            <div class="k"><div class="t">مواقع حديثة</div><div class="s">تصميم وتجربة مستخدم</div></div>
+            <div class="k"><div class="t">محتوى مُلفت</div><div class="s">تصميم سوشيال يومي/شهري</div></div>
+            <div class="k"><div class="t">إدارة كاملة</div><div class="s">مواقع + شبكات اجتماعية</div></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="mock">
+            <div class="shine" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section><!-- Services -->
+<section id="services" class="section container reveal">
+  <h2>خدماتنا</h2>
+  <p class="sub">حلول متكاملة من الفكرة إلى الإطلاق وإدارة النمو.</p>
+  <div class="grid grid-3">
+    <div class="card service">
+      <div class="icon" aria-hidden="true">💻</div>
+      <h3>تصميم مواقع ويب احترافية</h3>
+      <p>مواقع متجاوبة، سريعة، آمنة، محسّنة لمحركات البحث، ومبنية بمعايير حديثة.</p>
+    </div>
+    <div class="card service">
+      <div class="icon" aria-hidden="true">🎨</div>
+      <h3>تصميم محتوى شبكات التواصل</h3>
+      <p>قوالب وهوية بصرية، تصاميم يومية/أسبوعية، وجدولة منشورات بطريقة ذكية.</p>
+    </div>
+    <div class="card service">
+      <div class="icon" aria-hidden="true">📱</div>
+      <h3>إدارة المواقع ووسائل التواصل</h3>
+      <p>إدارة كاملة للموقع والحسابات، متابعة الرسائل، تقارير أداء، وتحسين مستمر.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio" class="section container reveal portfolio">
+  <h2>نماذج أعمال</h2>
+  <p class="sub">لقطات توضيحية — يمكن استبدالها بأعمالك الفعلية لاحقًا.</p>
+  <div class="grid grid-3">
+    <div class="card item">
+      <div class="thumb" role="img" aria-label="تصميم صفحة هبوط لشركة خدمات"></div>
+      <strong>صفحة هبوط — شركة خدمات</strong>
+      <span class="muted">بنية سريعة + دعوة قوية للتواصل</span>
+    </div>
+    <div class="card item">
+      <div class="thumb" role="img" aria-label="متجر إلكتروني بسيط"></div>
+      <strong>متجر إلكتروني بسيط</strong>
+      <span class="muted">تصميم نظيف + سهولة تصفح</span>
+    </div>
+    <div class="card item">
+      <div class="thumb" role="img" aria-label="شبكات اجتماعية — هوية مرئية"></div>
+      <strong>حزمة سوشيال</strong>
+      <span class="muted">نظام قوالب قابل للتوسّع</span>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing" class="section container reveal pricing">
+  <h2>باقات مرنة</h2>
+  <p class="sub">اختر ما يناسبك — ويمكن تخصيص كل باقة حسب احتياجك.</p>
+  <div class="grid grid-3">
+    <div class="card plan">
+      <div class="title"><strong>أساسي</strong><span class="badge">موقع تعريفي</span></div>
+      <ul>
+        <li>صفحات: الرئيسية + تواصل + خدمة/منتج</li>
+        <li>تصميم متجاوب + سرعة محسّنة</li>
+        <li>ربط واتساب وبريد إلكتروني</li>
+      </ul>
+      <a class="btn" href="https://wa.me/97333375858?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%20%D9%84%D9%84%D9%85%D9%88%D9%82%D8%B9" target="_blank" rel="noopener">اطلب تقدير</a>
+    </div>
+    <div class="card plan" style="outline:2px solid color-mix(in oklab, var(--brand) 40%, transparent); outline-offset:2px">
+      <div class="title"><strong>احترافي</strong><span class="badge">الأكثر طلبًا</span></div>
+      <ul>
+        <li>كل ما في الأساسي + صفحات إضافية</li>
+        <li>تحسين SEO أولي + تكامل تحليلات</li>
+        <li>حزمة قوالب سوشيال شهريًا</li>
+      </ul>
+      <a class="btn" href="https://wa.me/97333375858?text=%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A%20%D9%85%D8%B9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84" target="_blank" rel="noopener">اطلب تقدير</a>
+    </div>
+    <div class="card plan">
+      <div class="title"><strong>شركة</strong><span class="badge">مخصصة</span></div>
+      <ul>
+        <li>لوحة تحكّم/بوابة عملاء</li>
+        <li>تكاملات خاصة وواجهات API</li>
+        <li>إدارة كاملة للموقع والحسابات</li>
+      </ul>
+      <a class="btn" href="mailto:Richadvadv@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D9%84%D8%A8%D8%A7%D9%82%D8%A9%20%D8%B4%D8%B1%D9%83%D8%A9" >راسلنا بالبريد</a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section class="section container reveal why">
+  <h2>لماذا <span class="grad-text">تصاميم البحرين</span>؟</h2>
+  <ul>
+    <li><strong>تدرّج لوني جذاب + عرض أنيق:</strong> واجهات حديثة ولمسات بصرية متوازنة.</li>
+    <li><strong>سرعة وتجربة مستخدم ممتازة:</strong> بنية خفيفة وتحميل سريع.</li>
+    <li><strong>قابلية تطوير:</strong> شيفرة منظّمة وقابلة للتوسّع لاحقًا.</li>
+    <li><strong>تركيز على النتيجة:</strong> دعوات تواصل واضحة وتحويلات أعلى.</li>
+  </ul>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section container reveal contact">
+  <h2>تواصل معنا الآن</h2>
+  <p class="sub">نسعد بخدمتك عبر الواتساب أو الهاتف أو البريد.</p>
+
+  <div class="cards">
+    <div class="card c-card">
+      <strong>واتساب</strong>
+      <a class="btn" href="https://wa.me/97333375858" target="_blank" rel="noopener">محادثة مباشرة</a>
+      <small>00973&nbsp;3337&nbsp;5858</small>
+    </div>
+    <div class="card c-card">
+      <strong>اتصال هاتفي</strong>
+      <a class="btn outline" href="tel:+97333375858">اتصل الآن</a>
+      <small>+973&nbsp;3337&nbsp;5858</small>
+    </div>
+    <div class="card c-card">
+      <strong>بريد إلكتروني</strong>
+      <a class="btn outline" href="mailto:Richadvadv@gmail.com">Richadvadv@gmail.com</a>
+      <small>نرد خلال وقت وجيز</small>
+    </div>
+  </div>
+
+  <form aria-label="نموذج تواصل سريع" onsubmit="sendMessage(event)">
+    <div class="grid grid-2">
+      <div>
+        <label for="name">الاسم</label>
+        <input id="name" name="name" required placeholder="اسمك الكريم" />
+      </div>
+      <div>
+        <label for="phone">رقم الهاتف</label>
+        <input id="phone" name="phone" inputmode="tel" placeholder="مثال: 0097333375858" />
+      </div>
+    </div>
+    <div class="grid grid-2">
+      <div>
+        <label for="service">الخدمة المطلوبة</label>
+        <select id="service" name="service">
+          <option>تصميم موقع ويب</option>
+          <option>تصميم محتوى سوشيال</option>
+          <option>إدارة مواقع وشبكات التواصل</option>
+          <option>استشارة عامة</option>
+        </select>
+      </div>
+      <div>
+        <label for="email">البريد الإلكتروني (اختياري)</label>
+        <input id="email" name="email" type="email" placeholder="example@mail.com" />
+      </div>
+    </div>
+    <div>
+      <label for="msg">نبذة عن مشروعك</label>
+      <textarea id="msg" name="msg" placeholder="أخبرنا بالنتيجة التي تريد الوصول إليها ومتى تريد البدء"></textarea>
+    </div>
+    <div class="actions">
+      <button type="submit" class="btn">إرسال عبر واتساب</button>
+      <button type="button" class="btn outline" onclick="sendEmail()">إرسال عبر البريد</button>
+    </div>
+  </form>
+</section>
+
+  </main>  <footer>
+    <div class="container ft">
+      <div>© <span id="year"></span> تصاميم البحرين — كل الحقوق محفوظة.</div>
+      <div style="opacity:.8">واتساب: <a href="https://wa.me/97333375858" target="_blank" rel="noopener">00973 3337 5858</a> · بريد: <a href="mailto:Richadvadv@gmail.com">Richadvadv@gmail.com</a></div>
+    </div>
+  </footer>  <script>
+    // Reveal on scroll
+    const observer = new IntersectionObserver((entries)=>{
+      for(const e of entries){ if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target);} }
+    }, {threshold: 0.08});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Helpers
+    function enc(v){return encodeURIComponent(v||'').replace(/%20/g,'+')}
+
+    function buildMessage(){
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const service = document.getElementById('service').value;
+      const msg = document.getElementById('msg').value.trim();
+      return `الاسم: ${name}\nالهاتف: ${phone}\nالبريد: ${email}\nالخدمة: ${service}\n\nالرسالة:\n${msg}`
+    }
+
+    function sendMessage(e){
+      e.preventDefault();
+      const text = buildMessage();
+      const url = `https://wa.me/97333375858?text=${enc('طلب عرض سعر — تصاميم البحرين')}%0A%0A${enc(text)}`;
+      window.open(url, '_blank');
+    }
+
+    function sendEmail(){
+      const text = buildMessage();
+      const subject = enc('طلب عرض سعر — تصاميم البحرين');
+      const body = enc(text);
+      window.location.href = `mailto:Richadvadv@gmail.com?subject=${subject}&body=${body}`;
+    }
+  </script></body>
+</html>
